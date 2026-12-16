@@ -1,16 +1,26 @@
-# JARVIS AI
 
-A Smart Personal AI Voice Assistant.
+print("================================")
+print("       JARVIS AI ONLINE")
+print("================================")
 
-## Features
-- Female AI Voice
-- Bengali Voice Conversation
-- AI Chat Assistant
-- Voice Recognition
-- Android Phone Assistance
+print("Hello! Ami tomar JARVIS AI.")
 
-## Project Status
-Development Started 🚀
+while True:
+    command = input("\nboss: ").lower()
 
-## Developer
-JARVIS AI Project
+    if command in ["bye", "exit", "bondho"]:
+        print("JARVIS: Abar kotha hobe!")
+        break
+
+    elif "hello" in command:
+        print("JARVIS: Hello! Kemon acho?")
+
+    elif "name" in command:
+        print("JARVIS: Amar naam JARVIS.")
+
+    elif "time" in command:
+        from datetime import datetime
+        print("JARVIS:", datetime.now().strftime("%I:%M %p"))
+
+    else:
+        print("JARVIS: Bujhte parchi. Aro bolo!")
