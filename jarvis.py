@@ -1,26 +1,36 @@
 
-print("================================")
-print("       JARVIS AI ONLINE")
-print("================================")
+import datetime
 
-print("Hello! Ami tomar JARVIS AI.")
+print("JARVIS AI STARTED!")
+print("Jarvis: Hello Boss! Ami tomar Jarvis.")
 
 while True:
-    command = input("\nboss: ").lower()
+    user = input("Boss: ").lower().strip()
 
-    if command in ["bye", "exit", "bondho"]:
-        print("JARVIS: Abar kotha hobe!")
-        break
+        if user in ["exit", "bye", "bondho"]:
+                print("Jarvis: Bye Boss!")
+                        break
 
-    elif "hello" in command:
-        print("JARVIS: Hello! Kemon acho?")
+                         4   elif "hello" in user or "hi" in user:
+                                    print("Jarvis: Hello Boss! Kemon acho?")
 
-    elif "name" in command:
-        print("JARVIS: Amar naam JARVIS.")
+                                        elif "name" in user or "naam" in user:
+                                                print("Jarvis: Amar naam Jarvis AI.")
 
-    elif "time" in command:
-        from datetime import datetime
-        print("JARVIS:", datetime.now().strftime("%I:%M %p"))
+                                                    elif "time" in user or "somoy" in user:
+                                                            now = datetime.datetime.now()
+                                                                    print("Jarvis:", now.strftime("%I:%M %p"))
 
-    else:
-        print("JARVIS: Bujhte parchi. Aro bolo!")
+                                                                        elif "friend" in user:
+                                                                                print("Jarvis: Of course Boss! Ami tomar friend.")
+
+                                                                                    elif "who are you" in user:
+                                                                                            print("Jarvis: I am your personal assistant.")
+
+                                                                                                elif "how are you" in user:
+                                                                                                        print("Jarvis: I am fine Boss!")
+
+                                                                                                            else:
+                                                                                                                    print("Jarvis: Bujhte parchi Boss. Aro bolo!")
+                
+        print
